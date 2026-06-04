@@ -9,3 +9,11 @@ Repositorio para concurso de equipo Denavit
 2. Cristóbal -> Revisar SAM, cómo hacer prompt engineering
 3. Alexandro -> Revisar videos, describir sucesos generales, así como homotopía, técnicas de tracking en futbol robótico
 4. Azahel -> Revisar bytetrack, implementar tracking y visualización en caso juguete
+
+
+
+# Instalacion
+
+Para usar *src/fine_tune.py* instalar requirements.txt
+
+Si se quiere usar *src/test.py* instalar requirements y a parte cargar dataset en fomato COCO segmentation en data/ también cargar modelo.pth en models
